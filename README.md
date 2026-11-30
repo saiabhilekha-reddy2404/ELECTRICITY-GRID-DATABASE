@@ -20,6 +20,8 @@ It uses SQL queries to organize records, monitor electricity consumption, and pe
 - MySQL
 - Relational Database Management System (RDBMS)
 
+## Repository Structure
+
 electricity-grid-database/
 │
 ├── database/
